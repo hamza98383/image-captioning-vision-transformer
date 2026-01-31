@@ -12,6 +12,16 @@ The model identifies objects and their relationships within an image to produce 
 
 ---
 
+## 📂 Dataset Information
+
+The model was trained and evaluated using the **Flickr8k Dataset**. This dataset is a popular benchmark for sentence-based image description, consisting of 8,000 images each paired with five different captions.
+
+* **Images:** 8,000 diverse images showing people and animals in various scenes.
+* **Captions:** Each image has 5 distinct descriptions to capture different aspects of the visual content.
+* **Download Link:** You can download the dataset from Kaggle here: [Flickr8k Dataset on Kaggle](https://www.kaggle.com/datasets/adityajn105/flickr8k)
+
+---
+
 ## ✨ Key Features & Technical Workflow
 
 ### 🛠️ Hybrid Transformer Architecture
@@ -22,7 +32,7 @@ The model identifies objects and their relationships within an image to produce 
 ### 🧠 Optimization & Evaluation
 * **Bayesian Optimization:** Used **Optuna** to perform 100 trials for hyperparameter tuning, optimizing learning rates, dropout, and embedding dimensions.
 * **Interpretability:** Integrated **ViT-based Attention Heatmaps** to visualize which image regions the model focuses on when generating specific words.
-* **Data Preprocessing:** Handled text tokenization, vocabulary mapping, and image transformations (resizing to 224x224) for the Flickr8k dataset.
+* **Data Preprocessing:** Handled text tokenization, vocabulary mapping, and image transformations (resizing to 224x224).
 
 ---
 
@@ -47,7 +57,7 @@ The model identifies objects and their relationships within an image to produce 
 
 ## 👤 Author
 **Hamza Ali Khan** 🎓 BSc (Hons) Computer Science with Artificial Intelligence  
-🏫 University of Greenwich  
+🏫 University of Greenwich
 
 🔗 [LinkedIn](https://www.linkedin.com/in/hamza-ali-khan-69116820b/) | [GitHub](https://github.com/hamza98383)
 
